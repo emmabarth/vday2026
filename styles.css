@@ -1,13 +1,12 @@
 .styles {
     background-color: blueviolet;
     color: #e3c0c0;
+    list-style-type: none;
 }
 .header {
     background-color: red;
     color:white
 }
-.listie {
+.linkie {
     color:pink;
-        list-style-type: none;
-
 }
