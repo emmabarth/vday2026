@@ -1,0 +1,13 @@
+.styles {
+    background-color: blueviolet;
+    color: #e3c0c0;
+}
+.header {
+    background-color: red;
+    color:white
+}
+.listie {
+    color:pink;
+        list-style-type: none;
+
+}
